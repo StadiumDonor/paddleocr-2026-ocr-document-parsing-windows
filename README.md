@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 PaddleOCR is an Apache-2.0 Python toolkit from PaddlePaddle that reads text from images and turns whole PDF pages into structured Markdown or JSON. On 30 December 2026 the repository at github.com/PaddlePaddle/PaddleOCR had 95,178 stars, 11,862 forks and 362 open issues, was created on 8 May 2020, and was last pushed on 3 December 2026. The latest PyPI release is paddleocr 3.8.0, uploaded on 3 December 2026, and the matching GitHub release is v3.8.0 the same day.
@@ -27,7 +27,7 @@ Installation on Windows is the ordinary Python route: pip install paddleocr, or 
 ![PaddleOCR-VL demo parsing a certificate into structured Markdown with layout blocks and recognized fields](screenshots/paddleocr-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -171,7 +171,7 @@ Use the download button on this page — it opens the PaddleOCR 2026 3.8.0 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_paddleocr-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
