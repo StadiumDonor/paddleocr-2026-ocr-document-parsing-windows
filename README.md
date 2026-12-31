@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="PaddleOCR 2026 logo" width="96"></p>
 <h1 align="center">PaddleOCR 2026</h1>
 <p align="center">Turns images and PDFs into structured Markdown or JSON: PP-OCRv6 text recognition in 50 languages, PaddleOCR-VL 1.8 document parsing, PP-StructureV3 layout and table extraction, plus an MCP server for agents</p>
+<p align="center"><b>PaddleOCR 2026 3.8.0 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -156,6 +157,14 @@ Both frames are taken from the demo animations in the project's own README. The 
 Both. Inference comes from the pip package, while fine-tuning needs the repository cloned plus pip install -r requirements.txt, and PaddlePaddle 3.0 or newer. The README points at training docs for detection, recognition and layout models.
 
 </details>
+
+<details>
+<summary>Where can I download PaddleOCR 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the PaddleOCR 2026 3.8.0 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: paddleocr 2026 free download, paddleocr 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
